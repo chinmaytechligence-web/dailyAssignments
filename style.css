@@ -18,19 +18,15 @@ body {
   color: var(--text-color);
 }
 
-.page-header{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 2rem;
-}
-
 .page-main{
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 2px;;
 }
-
+.page-header{
+  gap: 1rem;
+  
+}
 .arti-card{
   background-color: var(--card-color);
   padding: 2rem;
