@@ -1,3 +1,73 @@
 :root{
-  
+  --primary-color: blue;
+  --secondary-color: black;
+  --background-color:#f5f5f5;
+  --card-color: #ffffff;
+  --text-color: #334155;
+  --main-font: Arial, sans-serif;
+}
+
+*{
+  margin: 0%;
+  padding: 0%;
+}
+
+body {
+  font-family: var(--main-font);
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.page-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.page-main{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2px;;
+}
+
+.arti-card{
+  background-color: var(--card-color);
+  padding: 2rem;
+  border-radius: 2px;
+  margin-bottom: 2rem;
+}
+
+.arti-card:hover{
+  transform: translateY(-0.3rem);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+
+.sidebar{
+  background-color: var(--card-color);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  height: fit-content;
+}
+
+.newsletter-form{
+  display: flex;
+  flex-direction: column;
+}
+
+button{
+  border-radius: black;
+  cursor: pointer;
+  padding: 0.1rem;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background-color: red;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  text-align: center;
+  padding-top: 1rem;
 }
